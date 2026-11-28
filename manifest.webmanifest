@@ -1,0 +1,16 @@
+{
+  "name": "رمضان ایپ — Ramzan App",
+  "short_name": "رمضان ایپ",
+  "description": "نماز کے اوقات، سحری افطار، قبلہ، ہجری کیلنڈر",
+  "lang": "ur",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#0a3d2c",
+  "icons": [
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
